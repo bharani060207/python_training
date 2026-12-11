@@ -1,0 +1,5 @@
+s = input().strip()
+old_char = input().strip()
+new_char = input().strip()
+result = s.replace(old_char, new_char)
+print(result)
